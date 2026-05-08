@@ -1,0 +1,64 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "retry": "Intentar de nuevo",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "done": "Listo",
+    "back": "Atrás",
+    "send": "Enviar",
+    "clear": "Limpiar"
+  },
+  "tabs": {
+    "tasks": "Tareas",
+    "askAI": "Preguntar IA",
+    "profile": "Perfil"
+  },
+  "tasks": {
+    "title": "Flujos de Trabajo",
+    "subtitle": "Selecciona una tarea para cargar su guía completa",
+    "searchPlaceholder": "Buscar tareas...",
+    "workflow": "Proceso",
+    "materials": "Materiales Necesarios",
+    "tools": "Herramientas Requeridas",
+    "steps": "Proceso Paso a Paso",
+    "tips": "Consejos Profesionales",
+    "safety": "Requisitos de Seguridad",
+    "loadingWorkflow": "Cargando proceso...",
+    "cachedBadge": "Guardado sin conexión",
+    "noResults": "No se encontraron tareas"
+  },
+  "askAI": {
+    "title": "Preguntar a MasonPro IA",
+    "subtitle": "Respuestas expertas instantáneas",
+    "placeholder": "Haz cualquier pregunta sobre albañilería...",
+    "quickQuestions": "Preguntas Rápidas",
+    "typing": "Pensando...",
+    "clearChat": "Limpiar Chat",
+    "addPhoto": "Agregar Foto",
+    "recordVoice": "Mantener para Grabar",
+    "recording": "Grabando... Suelta para enviar",
+    "emptyState": "Pregunta cualquier cosa sobre albañilería, materiales o técnicas",
+    "errorMessage": "No se pudo obtener respuesta. Verifica tu conexión."
+  },
+  "profile": {
+    "title": "Perfil y Configuración",
+    "workerName": "Nombre del Trabajador",
+    "role": "Rol de Trabajo",
+    "language": "Idioma",
+    "offlineMode": "Modo sin Conexión",
+    "offlineModeDesc": "Guardar procesos para usar sin internet",
+    "cachedWorkflows": "Procesos Guardados",
+    "clearCache": "Limpiar Todo el Caché",
+    "apiKey": "Clave API de Anthropic",
+    "apiKeyPlaceholder": "sk-ant-...",
+    "apiKeyDesc": "Necesaria para funciones de IA",
+    "appVersion": "Versión de la App",
+    "saveProfile": "Guardar Perfil",
+    "profileSaved": "¡Perfil guardado!",
+    "cacheCleared": "Caché eliminado",
+    "noCachedItems": "No hay procesos guardados aún",
+    "deleteCache": "Eliminar"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "MasonPro",
+    "slug": "masonpro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#EA580C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.masonpro.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "MasonPro uses your microphone to record voice questions.",
+        "NSPhotoLibraryUsageDescription": "MasonPro uses your photo library to add images to questions.",
+        "NSCameraUsageDescription": "MasonPro uses your camera to capture site photos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#EA580C"
+      },
+      "package": "com.masonpro.app",
+      "permissions": [
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-image-picker",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow MasonPro to access your microphone."
+        }
+      ]
+    ]
+  }
+}

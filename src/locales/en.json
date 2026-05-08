@@ -1,0 +1,64 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "save": "Save",
+    "done": "Done",
+    "back": "Back",
+    "send": "Send",
+    "clear": "Clear"
+  },
+  "tabs": {
+    "tasks": "Tasks",
+    "askAI": "Ask AI",
+    "profile": "Profile"
+  },
+  "tasks": {
+    "title": "Task Workflows",
+    "subtitle": "Select a task to load its complete field guide",
+    "searchPlaceholder": "Search tasks...",
+    "workflow": "Workflow",
+    "materials": "Materials Needed",
+    "tools": "Tools Required",
+    "steps": "Step-by-Step Process",
+    "tips": "Pro Tips",
+    "safety": "Safety Requirements",
+    "loadingWorkflow": "Loading workflow...",
+    "cachedBadge": "Saved Offline",
+    "noResults": "No tasks found"
+  },
+  "askAI": {
+    "title": "Ask MasonPro AI",
+    "subtitle": "Get instant expert answers",
+    "placeholder": "Ask any masonry question...",
+    "quickQuestions": "Quick Questions",
+    "typing": "Thinking...",
+    "clearChat": "Clear Chat",
+    "addPhoto": "Add Photo",
+    "recordVoice": "Hold to Record",
+    "recording": "Recording... Release to send",
+    "emptyState": "Ask anything about masonry, materials, or techniques",
+    "errorMessage": "Could not get a response. Check your connection."
+  },
+  "profile": {
+    "title": "Profile & Settings",
+    "workerName": "Worker Name",
+    "role": "Job Role",
+    "language": "Language",
+    "offlineMode": "Offline Mode",
+    "offlineModeDesc": "Cache workflows for use without internet",
+    "cachedWorkflows": "Cached Workflows",
+    "clearCache": "Clear All Cache",
+    "apiKey": "Anthropic API Key",
+    "apiKeyPlaceholder": "sk-ant-...",
+    "apiKeyDesc": "Required for AI features",
+    "appVersion": "App Version",
+    "saveProfile": "Save Profile",
+    "profileSaved": "Profile saved!",
+    "cacheCleared": "Cache cleared",
+    "noCachedItems": "No workflows cached yet",
+    "deleteCache": "Delete"
+  }
+}
